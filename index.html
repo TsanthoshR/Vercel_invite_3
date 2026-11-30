@@ -1,0 +1,567 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Theodosia &amp; Santhosh</title>
+<meta name="description" content="Wedding of Theodosia and Santhosh, Monday 28 December 2026, Kattuvilai.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500&family=Noto+Sans+Tamil:wght@400;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Theodosia &amp; Santhosh</title>
+<meta name="description" content="Wedding of Theodosia and Santhosh, Monday 28 December 2026, Kattuvilai.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ivory: #faf7fc;
+    --paper: #f3edf8;
+    --ink: #2b1a3d;
+    --muted: #6b5a7a;
+    --sage: #7d6a92;
+    --gold: #6f3f94;
+    --line: #d6c4e4;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --ivory: #1d1526; --paper: #271d33; --ink: #efe6f7; --muted: #bfb0d0;
+      --sage: #b7a3cf; --gold: #c9a6e8; --line: #4a3a5e;
+    }
+  }
+  :root[data-theme="dark"] {
+    --ivory: #1d1526; --paper: #271d33; --ink: #efe6f7; --muted: #bfb0d0;
+    --sage: #b7a3cf; --gold: #c9a6e8; --line: #4a3a5e;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    background: var(--ivory);
+    color: var(--ink);
+    font-family: 'Jost', system-ui, sans-serif;
+    font-weight: 300;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2.5rem 1rem;
+    overflow-x: hidden;
+  }
+  main {
+    width: 100%;
+    max-width: 520px;
+    text-align: center;
+    background: var(--paper);
+    border: 1px solid var(--line);
+    padding: 3rem 1.5rem 2.5rem;
+    position: relative;
+  }
+  main::before {
+    content: "";
+    position: absolute;
+    inset: 8px;
+    border: 1px solid var(--line);
+    pointer-events: none;
+  }
+  .cross { width: 22px; height: 30px; color: var(--gold); margin: 0 auto 1rem; display: block; }
+  .lead {
+    font-size: 0.85rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin: 0;
+  }
+  h1 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-weight: 500;
+    font-size: clamp(2.4rem, 9vw, 3.4rem);
+    line-height: 1.05;
+    margin: 0.6rem 0 0;
+  }
+  .amp {
+    display: block;
+    font-style: italic;
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-style: italic;
+    color: var(--gold);
+    font-size: 1.8rem;
+    line-height: 1.2;
+    margin: 0.1rem 0;
+  }
+  .verse {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-style: italic;
+    font-size: 1.35rem;
+    color: var(--sage);
+    margin: 2rem auto 0;
+    max-width: 22ch;
+    line-height: 1.35;
+  }
+  .rule {
+    width: 60px;
+    height: 1px;
+    background: var(--gold);
+    margin: 2rem auto;
+  }
+  .event-name {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-weight: 500;
+    font-size: 2rem;
+    margin: 0;
+  }
+  .event-date {
+    font-size: 1.05rem;
+    font-weight: 400;
+    margin: 0.4rem 0 0;
+    letter-spacing: 0.02em;
+  }
+  .event-time {
+    color: var(--muted);
+    margin: 0.2rem 0 0;
+  }
+  .venue {
+    margin: 1.6rem 0 0;
+  }
+  .venue-label {
+    display: block;
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 1.25rem;
+    font-weight: 500;
+  }
+  .venue-sub {
+    display: block;
+    color: var(--muted);
+    font-size: 0.95rem;
+  }
+  .map-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    margin-top: 0.8rem;
+    padding: 0.5rem 1.1rem;
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    text-decoration: none;
+    font-size: 0.85rem;
+    letter-spacing: 0.06em;
+    border-radius: 999px;
+  }
+  .map-btn:hover, .map-btn:focus-visible { background: var(--gold); color: var(--ivory); }
+  .map-btn svg { width: 16px; height: 16px; }
+  .after {
+    margin-top: 2rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--line);
+  }
+  .dress {
+    margin: 2rem 0 0;
+    font-size: 0.95rem;
+    color: var(--muted);
+  }
+  footer {
+    margin-top: 2rem;
+    font-size: 0.8rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  @media (max-width: 380px) {
+    main { padding: 2.4rem 1.1rem 2rem; }
+  }
+  .attrib { display: block; font-family: 'Jost', sans-serif; font-style: normal; font-size: 0.8rem; letter-spacing: 0.12em; text-transform: uppercase; margin-top: 0.8rem; color: var(--muted); }
+  .invite { margin: 1.2rem 0 0; font-size: 1rem; color: var(--ink); }
+  .note { margin: 2rem 0 0; color: var(--muted); font-size: 1rem; }
+  .closing { margin: 2rem 0 0; font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-size: 1.25rem; color: var(--ink); }
+  :root {
+    --mist: #E2B24F;
+    --betel-deep: #2B1A3D;
+    --plum-deep: #2B1A3D;
+    --plum: #42265A;
+    --plum-light: #553273;
+    --marigold: #b08fd0;
+    --marigold-hover: #c6a9e0;
+    --on-envelope: #F5EEFA;
+    --serif: "Bodoni Moda", Didot, Georgia, serif;
+    --sans: "Jost", system-ui, sans-serif;
+    --rule: #d6c4e4;
+  }
+  /* Envelope stage ---------- */
+  .stage {
+    position: fixed;
+    inset: 0;
+    z-index: 20;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: calc(env(safe-area-inset-top, 0px) + 1.5rem) 1.25rem calc(env(safe-area-inset-bottom, 0px) + 1.5rem);
+    background-color: var(--mist);
+    overflow: hidden;
+    transition: background-color .8s ease, opacity .55s ease;
+  }
+  .stage-inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+    width: 100%;
+    padding-top: 9vh;
+  }
+  .env {
+    position: relative;
+    width: min(84vw, 28rem);
+    aspect-ratio: 1.4 / 1;
+    perspective: 1400px;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .env-back {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: var(--plum-deep);
+    border-radius: 5px;
+    box-shadow: 0 2.25rem 3.5rem -1.5rem rgba(14, 28, 19, .5);
+    transition: transform .6s cubic-bezier(.5, 0, .75, 0), opacity .5s ease;
+  }
+
+  .card {
+    position: absolute;
+    left: 5%;
+    right: 5%;
+    top: 6%;
+    height: 88%;
+    z-index: 3;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: .6em;
+    padding: 6% 8%;
+    text-align: center;
+    background: var(--paper);
+    color: var(--ink);
+    border-radius: 3px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, .14), 0 .5rem 1.25rem -.5rem rgba(0, 0, 0, .25);
+    font-size: clamp(.62rem, 2.6vw, .82rem);
+    transition: transform 1s cubic-bezier(.2, .7, .2, 1), box-shadow .6s ease;
+  }
+  .card p { margin: 0; }
+  .card-lead, .card-date { color: var(--muted); }
+  .card-names { font-family: var(--serif); font-size: 2.2em; line-height: 1.1; text-wrap: balance; }
+
+  .pocket {
+    position: absolute;
+    inset: 0;
+    z-index: 4;
+    pointer-events: none;
+    transition: transform .6s cubic-bezier(.5, 0, .75, 0), opacity .5s ease;
+  }
+  .pocket-sides {
+    position: absolute;
+    inset: 0;
+    background: var(--plum);
+    border-radius: 0 0 5px 5px;
+    clip-path: polygon(0 0, 50% 54%, 100% 0, 100% 100%, 0 100%);
+  }
+  .pocket-bottom-wrap { position: absolute; inset: 0; filter: drop-shadow(0 -1px 1.5px rgba(0, 0, 0, .25)); }
+  .pocket-bottom {
+    position: absolute;
+    inset: 0;
+    background: var(--plum-light);
+    border-radius: 0 0 5px 5px;
+    clip-path: polygon(0 100%, 50% 50%, 100% 100%);
+  }
+
+  .flap {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    height: 58%;
+    z-index: 5;
+    transform-origin: 50% 0;
+    transform-style: preserve-3d;
+    pointer-events: none;
+    transition: transform .7s cubic-bezier(.45, .05, .25, 1), opacity .5s ease;
+  }
+  .flap-face { position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+  .flap-face span { position: absolute; inset: 0; clip-path: polygon(0 0, 100% 0, 50% 100%); }
+  .flap-outer { filter: drop-shadow(0 2px 2.5px rgba(0, 0, 0, .3)); }
+  .flap-outer span { background: var(--plum); }
+  .flap-inner { transform: rotateX(180deg); opacity: 0; }
+  .flap-inner span {
+    background:
+      radial-gradient(circle, rgba(255, 255, 255, .55) 1.1px, transparent 1.6px) 0 0 / 10px 10px,
+      var(--marigold);
+  }
+
+  .seal {
+    position: absolute;
+    left: 50%;
+    top: 58%;
+    z-index: 6;
+    width: clamp(4.25rem, 22%, 6.25rem);
+    aspect-ratio: 1;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: none;
+    cursor: pointer;
+    transform: translate(-50%, -50%);
+    -webkit-tap-highlight-color: transparent;
+  }
+  .seal:focus-visible { outline-offset: 6px; border-radius: 50%; }
+  .seal-half { position: absolute; inset: 0; transition: transform .55s cubic-bezier(.3, .6, .4, 1), opacity .45s ease; }
+  .seal-half svg { display: block; width: 100%; height: 100%; overflow: visible; filter: drop-shadow(0 3px 3px rgba(40, 24, 4, .35)); }
+  .seal-left { clip-path: polygon(0 0, 53% 0, 47% 22%, 55% 41%, 46% 60%, 54% 79%, 49% 100%, 0 100%); }
+  .seal-right { clip-path: polygon(53% 0, 100% 0, 100% 100%, 49% 100%, 54% 79%, 46% 60%, 55% 41%, 47% 22%); }
+
+  .env-to {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 8%;
+    z-index: 5;
+    margin: 0;
+    text-align: center;
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: clamp(.9rem, 3.8vw, 1.15rem);
+    color: var(--on-envelope);
+    pointer-events: none;
+    transition: opacity .35s ease;
+  }
+  .stage-hint { margin: 0; color: var(--muted); font-size: .95rem; transition: opacity .35s ease; }
+  .stage-skip {
+    padding: .25rem .5rem;
+    border: 0;
+    background: none;
+    color: var(--muted);
+    font-size: .95rem;
+    text-decoration: underline;
+    text-underline-offset: .25em;
+    text-decoration-thickness: 1px;
+    cursor: pointer;
+    transition: opacity .35s ease;
+  }
+
+  /* Opening sequence */
+  .is-cracking .seal { pointer-events: none; }
+  .is-cracking .seal-left { transform: translate(-22%, 26%) rotate(-26deg); opacity: 0; }
+  .is-cracking .seal-right { transform: translate(22%, 30%) rotate(22deg); opacity: 0; }
+  .is-cracking .env-to, .is-cracking .stage-hint, .is-cracking .stage-skip { opacity: 0; pointer-events: none; }
+  .is-flap-open .flap { transform: rotateX(180deg); }
+  .is-flap-open .flap-outer { opacity: 0; transition: opacity 0s linear .33s; }
+  .is-flap-open .flap-inner { opacity: 1; transition: opacity 0s linear .33s; }
+  .is-flap-behind .flap { z-index: 2; }
+  .is-card-out .card { transform: translateY(-48%); }
+  .is-dropping .pocket, .is-dropping .env-back { transform: translateY(35%); opacity: 0; }
+  .is-dropping .flap { transform: translateY(35%) rotateX(180deg); opacity: 0; }
+  .stage.is-settling { background-color: var(--paper); }
+  .is-settling .card {
+    z-index: 7;
+    transform: translateY(0) scale(1.06);
+    box-shadow: 0 0 0 rgba(0, 0, 0, 0), 0 0 0 0 rgba(0, 0, 0, 0);
+  }
+  .stage.is-gone { opacity: 0; pointer-events: none; }
+  .is-resetting, .is-resetting * { transition: none !important; animation: none !important; }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .seal { animation: breathe 2.8s ease-in-out infinite; }
+    .is-cracking .seal { animation: none; }
+  }
+  @keyframes breathe {
+    0%, 100% { transform: translate(-50%, -50%) scale(1); }
+    50% { transform: translate(-50%, -50%) scale(1.045); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .stage *, .stage *::before, .stage *::after { transition: none !important; animation: none !important; }
+    .stage { transition: opacity .25s ease; }
+  }
+
+  /* ---------- Invitation ---------- */
+
+  .stage .stage-hint, .stage .stage-skip { color: #3b2350; }
+</style>
+<body class="is-locked">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <radialGradient id="wax" cx="36%" cy="30%" r="78%">
+      <stop offset="0" stop-color="#F7CB78"/>
+      <stop offset=".45" stop-color="#E8A23A"/>
+      <stop offset=".85" stop-color="#C47F20"/>
+      <stop offset="1" stop-color="#A26615"/>
+    </radialGradient>
+    <filter id="rough" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="2" seed="7" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="7" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <symbol id="seal-art" viewBox="0 0 100 100">
+      <circle cx="50" cy="50" r="44" fill="url(#wax)" filter="url(#rough)"/>
+      <circle cx="50" cy="50" r="31" fill="none" stroke="#B9791D" stroke-width="2.2" opacity=".75"/>
+      <circle cx="50.8" cy="50.8" r="31" fill="none" stroke="#FBD89A" stroke-width="1" opacity=".5"/>
+      <text x="50.7" y="58.7" text-anchor="middle" font-family="'Noto Sans Tamil', sans-serif" font-weight="600" font-size="19" fill="#FBD89A" opacity=".6">தி &amp; ச</text>
+      <text x="50" y="58" text-anchor="middle" font-family="'Noto Sans Tamil', sans-serif" font-weight="600" font-size="19" fill="#A96A16">தி &amp; ச</text>
+    </symbol>
+  </defs>
+</svg>
+
+<div class="stage" id="stage">
+  <div class="stage-inner">
+    <div class="env" id="env">
+      <div class="env-back"></div>
+      <div class="card" aria-hidden="true">
+        <p class="card-lead">Together with their families</p>
+        <p class="card-names">Theodosia &amp; Santhosh</p>
+        <p class="card-date">28 December 2026</p>
+      </div>
+      <div class="pocket" aria-hidden="true">
+        <div class="pocket-sides"></div>
+        <div class="pocket-bottom-wrap"><div class="pocket-bottom"></div></div>
+      </div>
+      <div class="flap" aria-hidden="true">
+        <div class="flap-face flap-outer"><span></span></div>
+        <div class="flap-face flap-inner"><span></span></div>
+      </div>
+      <p class="env-to" id="envTo">For you</p>
+      <button class="seal" id="seal" type="button" aria-label="Open the invitation">
+        <span class="seal-half seal-left"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#seal-art"/></svg></span>
+        <span class="seal-half seal-right"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#seal-art"/></svg></span>
+      </button>
+    </div>
+    <p class="stage-hint">Tap the seal to open</p>
+    <button class="stage-skip" id="skipBtn" type="button">Skip to the details</button>
+  </div>
+</div>
+
+
+<main class="invite" id="invite" inert>
+  <p class="verse">&ldquo;Many waters cannot quench love; rivers cannot sweep it away.&rdquo;<span class="attrib">Song of Solomon 8:7</span></p>
+
+  <div class="rule"></div>
+
+  <p class="lead">Mr. Bellarmin &amp; Mrs. Johnsy<br>of Sirumalar Electrical Agency</p>
+  <p class="invite">cordially invite you to the wedding of their beloved daughter</p>
+
+  <h1>Theodosia</h1>
+  <span class="amp">with</span>
+  <h1>Santhosh</h1>
+
+  <div class="rule"></div>
+
+  <h2 class="event-name">The Wedding</h2>
+  <p class="event-date">Monday, 28th December 2026, at 9:00 AM</p>
+  <div class="venue">
+    <span class="venue-label">Our Lady of Annunciation Church</span>
+    <span class="venue-sub">Kattuvilai</span>
+    <a class="map-btn" href="https://www.google.com/maps/search/?api=1&amp;query=Our+Lady+of+Annunciation+Church+Kattuvilai" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+      <span>Open in Maps</span>
+    </a>
+  </div>
+
+  <p class="note">The Holy Mass and Wedding Ceremony will be followed by lunch at</p>
+  <div class="venue">
+    <span class="venue-label">Reginal High School</span>
+    <span class="venue-sub">Kattuvilai</span>
+    <a class="map-btn" href="https://www.google.com/maps/search/?api=1&amp;query=Reginal+High+School+Kattuvilai" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+      <span>Open in Maps</span>
+    </a>
+  </div>
+
+  <div class="rule"></div>
+
+  <h2 class="event-name">The Reception</h2>
+  <p class="event-date">Tuesday, 29th December 2026</p>
+  <p class="event-time">Evening</p>
+  <div class="venue">
+    <span class="venue-label">Raja Rathinam Mahal</span>
+    <span class="venue-sub">Virudhunagar, Tamil Nadu</span>
+    <a class="map-btn" href="https://www.google.com/maps/search/?api=1&amp;query=Raja+Rathinam+Mahal+Virudhunagar" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+      <span>Open in Maps</span>
+    </a>
+  </div>
+
+  <div class="rule"></div>
+
+  <h2 class="event-name">The Mumbai Reception</h2>
+  <p class="event-date">Saturday, 9th January 2027</p>
+  <p class="event-time">Evening, 6:30 PM onwards</p>
+  <div class="venue">
+    <span class="venue-label">Shakuntalam Hall</span>
+    <span class="venue-sub">Anushaktinagar, Mumbai</span>
+    <a class="map-btn" href="https://www.google.com/maps/search/?api=1&amp;query=Shakuntalam+Hall+Anushaktinagar+Mumbai" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+      <span>Open in Maps</span>
+    </a>
+  </div>
+
+
+  <p class="closing">Your gracious presence and blessings are cordially requested.</p>
+</main>
+<script>
+(() => {
+  "use strict";
+  const $ = (id) => document.getElementById(id);
+  const wait = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+  const reduceMotion = !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+  if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+
+  const params = new URLSearchParams(window.location.search);
+  const guest = (params.get("to") || "").replace(/\s+/g, " ").trim().slice(0, 60);
+  $("envTo").textContent = guest ? `For ${guest}` : "For you";
+
+  const stage = $("stage");
+  const env = $("env");
+  const seal = $("seal");
+  const skipBtn = $("skipBtn");
+  const invite = $("invite");
+
+  let seen = false;
+  try { seen = localStorage.getItem("invite-opened") === "1"; } catch (e) { /* storage unavailable */ }
+
+  let opening = false;
+
+  async function openEnvelope() {
+    if (opening) return;
+    opening = true;
+    if (reduceMotion) { reveal(); return; }
+    stage.classList.add("is-cracking");
+    await wait(380);
+    stage.classList.add("is-flap-open");
+    await wait(720);
+    stage.classList.add("is-flap-behind", "is-card-out");
+    await wait(1050);
+    stage.classList.add("is-dropping");
+    await wait(450);
+    stage.classList.add("is-settling");
+    await wait(850);
+    reveal();
+  }
+
+  function reveal() {
+    opening = true;
+    try { localStorage.setItem("invite-opened", "1"); } catch (e) { /* storage unavailable */ }
+    window.scrollTo(0, 0);
+    invite.inert = false;
+    document.body.classList.remove("is-locked");
+    stage.classList.add("is-gone");
+    setTimeout(() => { if (stage.classList.contains("is-gone")) stage.hidden = true; }, reduceMotion ? 260 : 600);
+  }
+
+  seal.addEventListener("click", (e) => { e.stopPropagation(); openEnvelope(); });
+  env.addEventListener("click", openEnvelope);
+  skipBtn.addEventListener("click", reveal);
+})();
+</script>
+</body>
+</html>
