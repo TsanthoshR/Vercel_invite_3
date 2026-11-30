@@ -388,9 +388,6 @@
   /* ---------- Invitation ---------- */
 
   .stage .stage-hint, .stage .stage-skip { color: #3b2350; }
-  /* Seal lifts and fades away before the flap opens */
-  .is-untying .seal { opacity: 0; transform: translateY(-14px); transition: opacity .6s ease, transform .6s ease; pointer-events: none; animation: none; }
-  .is-untying .env-to, .is-untying .stage-hint, .is-untying .stage-skip { opacity: 0; transition: opacity .3s ease; pointer-events: none; }
 </style>
 <body class="is-locked">
 
@@ -526,8 +523,8 @@
     if (opening) return;
     opening = true;
     if (reduceMotion) { reveal(); return; }
-    stage.classList.add("is-untying");
-    await wait(650);
+    stage.classList.add("is-cracking");
+    await wait(380);
     stage.classList.add("is-flap-open");
     await wait(720);
     stage.classList.add("is-flap-behind", "is-card-out");
