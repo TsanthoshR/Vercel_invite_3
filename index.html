@@ -305,7 +305,7 @@
     position: absolute;
     left: 50%;
     top: 58%;
-    z-index: 6;
+    z-index: 21;
     width: clamp(4.25rem, 22%, 6.25rem);
     aspect-ratio: 1;
     padding: 0;
@@ -388,6 +388,35 @@
   /* ---------- Invitation ---------- */
 
   .stage .stage-hint, .stage .stage-skip { color: #3b2350; }
+  /* Whimsical ribbon: the ribbon slides off, the seal fades, then the flap opens */
+  .env { position: relative; }
+  .ribbon {
+    position: absolute;
+    left: -4%; right: -4%;
+    top: 50%;
+    height: 16px;
+    transform: translateY(-50%);
+    background: linear-gradient(180deg, #f6dc8c 0%, #c99a3a 50%, #efcd72 100%);
+    box-shadow: 0 3px 6px rgba(0, 0, 0, .3);
+    z-index: 20;
+    pointer-events: none;
+    transition: transform .9s cubic-bezier(.55, 0, .25, 1), opacity .9s ease;
+  }
+  .ribbon::before, .ribbon::after {
+    content: "";
+    position: absolute;
+    top: 0; bottom: 0;
+    width: 10px;
+    background: inherit;
+  }
+  .ribbon::before { left: -6px; transform: skewY(-18deg); }
+  .ribbon::after { right: -6px; transform: skewY(18deg); }
+  .is-untying .ribbon { transform: translate(115%, -50%) rotate(-7deg); opacity: 0; }
+  .is-untying .seal { opacity: 0; transform: translateY(-30%) scale(.6); transition: opacity .45s ease, transform .45s ease; pointer-events: none; animation: none; }
+  .is-untying .env-to, .is-untying .stage-hint, .is-untying .stage-skip { opacity: 0; transition: opacity .3s ease; pointer-events: none; }
+  @media (prefers-reduced-motion: reduce) {
+    .ribbon { transition: none; }
+  }
 </style>
 <body class="is-locked">
 
@@ -429,6 +458,7 @@
         <div class="flap-face flap-outer"><span></span></div>
         <div class="flap-face flap-inner"><span></span></div>
       </div>
+      <div class="ribbon" aria-hidden="true"></div>
       <p class="env-to" id="envTo">For you</p>
       <button class="seal" id="seal" type="button" aria-label="Open the invitation">
         <span class="seal-half seal-left"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#seal-art"/></svg></span>
@@ -523,6 +553,8 @@
     if (opening) return;
     opening = true;
     if (reduceMotion) { reveal(); return; }
+    stage.classList.add("is-untying");
+    await wait(950);
     stage.classList.add("is-cracking");
     await wait(380);
     stage.classList.add("is-flap-open");
